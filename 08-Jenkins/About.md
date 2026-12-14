@@ -1,5 +1,5 @@
 ## 1. Jenkins
-Jenkins is an open-source automation server used to automate software development tasks, especially building, testing, and developing application.</br>
+Jenkins is an open-source automation server used to automate software development tasks, especially building, testing, and deploying application.</br>
 In simple word, jenkins automatically perform tasks that developers and system administrator would have to do manually.
 
 ## 2. Why do we use jenkins
