@@ -29,3 +29,9 @@ Jenkins automates this steps through a pipeline. Once new code is pushed to GitH
 -  **Jenkins** detect code changes and starts the pipeline
 - **Build**----> **Test**----> **Deploy**
 - **Application Server**, Latest application is deployed.
+
+## 5. What is CI/CD ?
+Jenkins widely used to implement CI/CD .
+CI (Continuous Integration) : Means Automatically integrate, Build, and Test code changes.
+CD (Continuous Delivery)    : Means keep software ready for release.
+CD (Continuous Deployment)  : Means Automatically release tested changes to production.
