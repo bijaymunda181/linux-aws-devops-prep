@@ -19,6 +19,6 @@ For Example, whenever developer update application code, an administrator had to
 3. Test the application
 4. copy application to server
 5. Restart application server
-This process takes time, especially when multiple servers are involved.
+This process takes time, especially when multiple servers are involved.</br>
 **How Jenkins solve this problem:**</br>
 Jenkins automates this steps through a pipeline. Once new code is pushed to GitHub, jenkins can automatically execute the configuration tasks.
