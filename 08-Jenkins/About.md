@@ -22,3 +22,10 @@ For Example, whenever developer update application code, an administrator had to
 This process takes time, especially when multiple servers are involved.</br>
 **How Jenkins solve this problem:**</br>
 Jenkins automates this steps through a pipeline. Once new code is pushed to GitHub, jenkins can automatically execute the configuration tasks.
+
+## 4. How does jenkins works ?
+- **Developer** Write application code
+- **Git/GitHub** store source code
+-  **Jenkins** detect code changes and starts the pipeline
+- **Build**----> **Test**----> **Deploy**
+- **Application Server**, Latest application is deployed.
