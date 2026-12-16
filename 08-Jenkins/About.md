@@ -35,3 +35,8 @@ Jenkins widely used to implement CI/CD .
 CI (Continuous Integration) : Means Automatically integrate, Build, and Test code changes.
 CD (Continuous Delivery)    : Means keep software ready for release.
 CD (Continuous Deployment)  : Means Automatically release tested changes to production.
+
+## 6. What is jenkins pipeline ?
+A jenkins pipeline is collection of automated stages that define the complete process of building, testing, and deploying an application.
+
+## 7. 
