@@ -1,19 +1,19 @@
 ## 1. What is SSH?
-Answer: SSH stands for Secure Shell. It is a network protocol used to securely connect to and manage remote servers over an encrypted connection.
+   Answer: SSH stands for Secure Shell. It is a network protocol used to securely connect to and manage remote servers over an encrypted connection.
 ## 2. What is the default SSH port number?
-Answer: The default SSH port number is 22.
+   Answer: The default SSH port number is 22.
 ## 3. Which service is responsible for SSH in Linux?
-Answer: The SSH service is managed by sshd (SSH daemon).
+   Answer: The SSH service is managed by sshd (SSH daemon).
    ```
    systemctl status sshd
    ```
 ## 4. What is the difference between SSH and Telnet?
-Answer:</br>
+   Answer:</br>
 - SSH provides encrypted communication.
 - Telnet sends data in plain text.
 - SSH is more secure than Telnet.
 ## 5. What is the SSH client?
-Answer: An SSH client is a tool used to connect to a remote server securely.</br>
+   Answer: An SSH client is a tool used to connect to a remote server securely.</br>
 Example:</br>
 ```
 ssh username@server-ip
@@ -36,7 +36,7 @@ ssh username@server-ip
    systemctl restart sshd
    ```
 ## 10. How do you connect to a remote Linux server?
-Answer
+    Answer
     ```
     ssh username@192.168.1.100
     ```
