@@ -39,7 +39,6 @@ ssh username@server-ip
    systemctl restart sshd
    ```
 ## 10. How do you connect to a remote Linux server?
-    Answer:
     ```
     ssh username@192.168.1.100
     ```
