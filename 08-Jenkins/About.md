@@ -39,4 +39,7 @@ CD (Continuous Deployment)  : Means Automatically release tested changes to prod
 ## 6. What is jenkins pipeline ?
 A jenkins pipeline is collection of automated stages that define the complete process of building, testing, and deploying an application.
 
-## 7. 
+## 7. What is difference between freestyle project and pipeline ?
+A freestyle is a traditional jenkins job configured mainly through the web interface, while pipeline defines automated workflow as code, usually in a Jenkinsfile . Pipeline supports multiple stages, parallel execution, version control and complex CI/CD workflow.
+
+## 8. 
