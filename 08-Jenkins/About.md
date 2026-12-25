@@ -42,4 +42,27 @@ A jenkins pipeline is collection of automated stages that define the complete pr
 ## 7. What is difference between freestyle project and pipeline ?
 A freestyle is a traditional jenkins job configured mainly through the web interface, while pipeline defines automated workflow as code, usually in a Jenkinsfile . Pipeline supports multiple stages, parallel execution, version control and complex CI/CD workflow.
 
-## 8. 
+## 8. Type of jenkins jobs ?
+There are mainly 3 types of jobs in jenkins:
+1. **Freestyle Project**</br>
+- The basic type of Jenkins job.
+- Configured through the Jenkins UI.
+- We can execute shell commands, build steps, and post-build actions.
+- No Jenkinsfile is required.
+**Example:** Execute a shell script to install an application.
+2. **Pipeline**</br>
+- Used to automate the CI/CD process.
+- Defined using a Jenkinsfile.
+- Contains stages such as Build, Test, and Deploy.
+- Supports automation through code.
+**Example:** Build an application, test it, and deploy it to an AWS EC2 instance.
+3. **Multibranch Pipeline**
+- Automatically detects multiple branches from a Git repository.
+- Each branch can have its own Jenkinsfile.
+- Jenkins automatically creates and runs pipelines for eligible branches.
+**Example:** A GitHub repository has ```main```, ```dev```, and ```feature``` branches. Jenkins detects these branches and runs their respective pipelines.</br>
+
+**Remember:** 
+- Freestyle = Configure through UI.
+- Pipeline = Write pipeline as code.
+- Multibranch = Automatically manage pipelines for multiple bra
