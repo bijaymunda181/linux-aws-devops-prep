@@ -66,3 +66,4 @@ There are mainly 3 types of jobs in jenkins:
 - Freestyle = Configure through UI.
 - Pipeline = Write pipeline as code.
 - Multibranch = Automatically manage pipelines for multiple branches
+- 
