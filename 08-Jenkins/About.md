@@ -48,18 +48,18 @@ There are mainly 3 types of jobs in jenkins:
 - The basic type of Jenkins job.
 - Configured through the Jenkins UI.
 - We can execute shell commands, build steps, and post-build actions.
-- No Jenkinsfile is required.
+- No Jenkinsfile is required.</br>
 **Example:** Execute a shell script to install an application.
 2. **Pipeline**</br>
 - Used to automate the CI/CD process.
 - Defined using a Jenkinsfile.
 - Contains stages such as Build, Test, and Deploy.
-- Supports automation through code.
+- Supports automation through code.</br>
 **Example:** Build an application, test it, and deploy it to an AWS EC2 instance.
 3. **Multibranch Pipeline**
 - Automatically detects multiple branches from a Git repository.
 - Each branch can have its own Jenkinsfile.
-- Jenkins automatically creates and runs pipelines for eligible branches.
+- Jenkins automatically creates and runs pipelines for eligible branches. </br>
 **Example:** A GitHub repository has ```main```, ```dev```, and ```feature``` branches. Jenkins detects these branches and runs their respective pipelines.</br>
 
 **Remember:** 
